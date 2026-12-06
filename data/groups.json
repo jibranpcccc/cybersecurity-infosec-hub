@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/securityCTF Challenge Hub",
+    "platform": "Reddit",
+    "category": "Ctf Competitions",
+    "memberCount": "88,000+ members",
+    "description": "Capture The Flag team coordination, competition writeups, reverse engineering challenges, and crypto problem solving.",
+    "joinUrl": "https://www.reddit.com/r/securityCTF/",
+    "tags": [
+      "ctf",
+      "writeups",
+      "competitions",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-06",
+    "featured": true
+  },
+  {
     "title": "Cybersecurity Global Telegram",
     "platform": "Telegram",
     "category": "Infosec",
@@ -12,7 +29,7 @@
       "cve",
       "telegram"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-02",
     "featured": true
   },
@@ -917,21 +934,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/securityCTF Challenge Hub",
-    "platform": "Reddit",
-    "category": "Ctf Competitions",
-    "memberCount": "88,000+ members",
-    "description": "Capture The Flag team coordination, competition writeups, reverse engineering challenges, and crypto problem solving.",
-    "joinUrl": "https://www.reddit.com/r/securityCTF/",
-    "tags": [
-      "ctf",
-      "writeups",
-      "competitions",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "OffSec Official Community",
