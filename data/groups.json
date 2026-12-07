@@ -1,5 +1,22 @@
 [
   {
+    "title": "OffSec Official Community",
+    "platform": "Discord",
+    "category": "Penetration Testing",
+    "memberCount": "85,000+ members",
+    "description": "Official Offensive Security Discord for OSCP, OSWE, and OSEP students, proving grounds machines, and lab discussions.",
+    "joinUrl": "https://discord.gg/offsec",
+    "tags": [
+      "offsec",
+      "oscp",
+      "penetration-testing",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-07",
+    "featured": true
+  },
+  {
     "title": "r/securityCTF Challenge Hub",
     "platform": "Reddit",
     "category": "Ctf Competitions",
@@ -12,7 +29,7 @@
       "competitions",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-06",
     "featured": true
   },
@@ -934,21 +951,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "OffSec Official Community",
-    "platform": "Discord",
-    "category": "Penetration Testing",
-    "memberCount": "85,000+ members",
-    "description": "Official Offensive Security Discord for OSCP, OSWE, and OSEP students, proving grounds machines, and lab discussions.",
-    "joinUrl": "https://discord.gg/offsec",
-    "tags": [
-      "offsec",
-      "oscp",
-      "penetration-testing",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/ReverseEngineering Subreddit",
