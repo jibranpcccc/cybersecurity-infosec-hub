@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/ReverseEngineering Subreddit",
+    "platform": "Reddit",
+    "category": "Penetration Testing",
+    "memberCount": "160,000+ members",
+    "description": "Technical forum dedicated to disassembly, binary analysis, IDA Pro, Ghidra, decompilation, and firmware auditing.",
+    "joinUrl": "https://www.reddit.com/r/ReverseEngineering/",
+    "tags": [
+      "reverse-engineering",
+      "ghidra",
+      "binaries",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-08",
+    "featured": true
+  },
+  {
     "title": "OffSec Official Community",
     "platform": "Discord",
     "category": "Penetration Testing",
@@ -12,7 +29,7 @@
       "penetration-testing",
       "discord"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-07",
     "featured": true
   },
@@ -951,21 +968,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/ReverseEngineering Subreddit",
-    "platform": "Reddit",
-    "category": "Penetration Testing",
-    "memberCount": "160,000+ members",
-    "description": "Technical forum dedicated to disassembly, binary analysis, IDA Pro, Ghidra, decompilation, and firmware auditing.",
-    "joinUrl": "https://www.reddit.com/r/ReverseEngineering/",
-    "tags": [
-      "reverse-engineering",
-      "ghidra",
-      "binaries",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "Bug Bounty Hunter Telegram",
