@@ -1,5 +1,22 @@
 [
   {
+    "title": "Bug Bounty Hunter Telegram",
+    "platform": "Telegram",
+    "category": "Bug Bounty",
+    "memberCount": "90,000+ members",
+    "description": "Real-time notifications of new public bounty programs, vulnerability writeups, automation scripts, and bounty tips.",
+    "joinUrl": "https://t.me/bugbounty",
+    "tags": [
+      "bugbounty",
+      "recon",
+      "automation",
+      "telegram"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-09",
+    "featured": true
+  },
+  {
     "title": "r/ReverseEngineering Subreddit",
     "platform": "Reddit",
     "category": "Penetration Testing",
@@ -12,7 +29,7 @@
       "binaries",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-08",
     "featured": true
   },
@@ -968,21 +985,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Bug Bounty Hunter Telegram",
-    "platform": "Telegram",
-    "category": "Bug Bounty",
-    "memberCount": "90,000+ members",
-    "description": "Real-time notifications of new public bounty programs, vulnerability writeups, automation scripts, and bounty tips.",
-    "joinUrl": "https://t.me/bugbounty",
-    "tags": [
-      "bugbounty",
-      "recon",
-      "automation",
-      "telegram"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/CompTIA Certification Study",
