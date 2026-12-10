@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/CompTIA Certification Study",
+    "platform": "Reddit",
+    "category": "Infosec",
+    "memberCount": "380,000+ members",
+    "description": "Massive study community for Security+, CySA+, PenTest+, and CASP+ certifications, practice questions, and exam tips.",
+    "joinUrl": "https://www.reddit.com/r/CompTIA/",
+    "tags": [
+      "comptia",
+      "security-plus",
+      "certification",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-10",
+    "featured": true
+  },
+  {
     "title": "Bug Bounty Hunter Telegram",
     "platform": "Telegram",
     "category": "Bug Bounty",
@@ -12,7 +29,7 @@
       "automation",
       "telegram"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-09",
     "featured": true
   },
@@ -985,21 +1002,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/CompTIA Certification Study",
-    "platform": "Reddit",
-    "category": "Infosec",
-    "memberCount": "380,000+ members",
-    "description": "Massive study community for Security+, CySA+, PenTest+, and CASP+ certifications, practice questions, and exam tips.",
-    "joinUrl": "https://www.reddit.com/r/CompTIA/",
-    "tags": [
-      "comptia",
-      "security-plus",
-      "certification",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "CTF Community Discord",
