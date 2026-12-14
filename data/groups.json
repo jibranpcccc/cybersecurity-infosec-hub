@@ -1,5 +1,22 @@
 [
   {
+    "title": "CTF Community Discord",
+    "platform": "Discord",
+    "category": "Ctf Competitions",
+    "memberCount": "55,000+ members",
+    "description": "Global CTF competitors hub organizing international tournament teams, live challenge solving, and post-game retrospectives.",
+    "joinUrl": "https://discord.gg/ctf",
+    "tags": [
+      "ctf",
+      "jeopardy",
+      "pwn",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-14",
+    "featured": true
+  },
+  {
     "title": "r/CompTIA Certification Study",
     "platform": "Reddit",
     "category": "Infosec",
@@ -12,7 +29,7 @@
       "certification",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-10",
     "featured": true
   },
@@ -1002,21 +1019,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "CTF Community Discord",
-    "platform": "Discord",
-    "category": "Ctf Competitions",
-    "memberCount": "55,000+ members",
-    "description": "Global CTF competitors hub organizing international tournament teams, live challenge solving, and post-game retrospectives.",
-    "joinUrl": "https://discord.gg/ctf",
-    "tags": [
-      "ctf",
-      "jeopardy",
-      "pwn",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/blueteamsec Defensive Ops",
