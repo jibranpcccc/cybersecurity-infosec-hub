@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/blueteamsec Defensive Ops",
+    "platform": "Reddit",
+    "category": "Infosec",
+    "memberCount": "55,000+ members",
+    "description": "Technical threat hunting, SIEM detection rules (Sigma/YARA), EDR analysis, digital forensics, and incident response.",
+    "joinUrl": "https://www.reddit.com/r/blueteamsec/",
+    "tags": [
+      "blue-team",
+      "threat-hunting",
+      "sigma",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-18",
+    "featured": true
+  },
+  {
     "title": "CTF Community Discord",
     "platform": "Discord",
     "category": "Ctf Competitions",
@@ -12,7 +29,7 @@
       "pwn",
       "discord"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-14",
     "featured": true
   },
@@ -1019,21 +1036,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/blueteamsec Defensive Ops",
-    "platform": "Reddit",
-    "category": "Infosec",
-    "memberCount": "55,000+ members",
-    "description": "Technical threat hunting, SIEM detection rules (Sigma/YARA), EDR analysis, digital forensics, and incident response.",
-    "joinUrl": "https://www.reddit.com/r/blueteamsec/",
-    "tags": [
-      "blue-team",
-      "threat-hunting",
-      "sigma",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "Kali Linux Official Discord",
