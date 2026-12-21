@@ -1,5 +1,22 @@
 [
   {
+    "title": "Kali Linux Official Discord",
+    "platform": "Discord",
+    "category": "Penetration Testing",
+    "memberCount": "60,000+ members",
+    "description": "Official community for the premier security testing OS, discussing tool integrations, hardware compatibility, and NetHunter.",
+    "joinUrl": "https://discord.gg/kali",
+    "tags": [
+      "kali-linux",
+      "offensive-tools",
+      "os",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-21",
+    "featured": true
+  },
+  {
     "title": "r/blueteamsec Defensive Ops",
     "platform": "Reddit",
     "category": "Infosec",
@@ -12,7 +29,7 @@
       "sigma",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-18",
     "featured": true
   },
@@ -1036,21 +1053,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Kali Linux Official Discord",
-    "platform": "Discord",
-    "category": "Penetration Testing",
-    "memberCount": "60,000+ members",
-    "description": "Official community for the premier security testing OS, discussing tool integrations, hardware compatibility, and NetHunter.",
-    "joinUrl": "https://discord.gg/kali",
-    "tags": [
-      "kali-linux",
-      "offensive-tools",
-      "os",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/redteamsec Operations",
