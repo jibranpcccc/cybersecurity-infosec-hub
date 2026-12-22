@@ -1,5 +1,22 @@
 [
   {
+    "title": "r/redteamsec Operations",
+    "platform": "Reddit",
+    "category": "Penetration Testing",
+    "memberCount": "48,000+ members",
+    "description": "Adversary emulation, C2 frameworks, evasion techniques, Active Directory attacks, and offensive security tradecraft.",
+    "joinUrl": "https://www.reddit.com/r/redteamsec/",
+    "tags": [
+      "red-team",
+      "adversary-emulation",
+      "c2",
+      "reddit"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-22",
+    "featured": true
+  },
+  {
     "title": "Kali Linux Official Discord",
     "platform": "Discord",
     "category": "Penetration Testing",
@@ -12,7 +29,7 @@
       "os",
       "discord"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-21",
     "featured": true
   },
@@ -1053,21 +1070,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "r/redteamsec Operations",
-    "platform": "Reddit",
-    "category": "Penetration Testing",
-    "memberCount": "48,000+ members",
-    "description": "Adversary emulation, C2 frameworks, evasion techniques, Active Directory attacks, and offensive security tradecraft.",
-    "joinUrl": "https://www.reddit.com/r/redteamsec/",
-    "tags": [
-      "red-team",
-      "adversary-emulation",
-      "c2",
-      "reddit"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "InfoSec News & Intelligence",
