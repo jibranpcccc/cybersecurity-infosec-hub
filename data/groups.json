@@ -1,5 +1,22 @@
 [
   {
+    "title": "SANS Institute Community",
+    "platform": "Discord",
+    "category": "Infosec",
+    "memberCount": "40,000+ members",
+    "description": "Premier cybersecurity training institute community discussing GIAC certifications, DFIR, and ICS/SCADA security.",
+    "joinUrl": "https://discord.gg/sans",
+    "tags": [
+      "sans",
+      "giac",
+      "dfir",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2026-12-29",
+    "featured": true
+  },
+  {
     "title": "r/Malware Analysis Lab",
     "platform": "Reddit",
     "category": "Penetration Testing",
@@ -12,7 +29,7 @@
       "ransomware",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-28",
     "featured": true
   },
@@ -1104,21 +1121,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "SANS Institute Community",
-    "platform": "Discord",
-    "category": "Infosec",
-    "memberCount": "40,000+ members",
-    "description": "Premier cybersecurity training institute community discussing GIAC certifications, DFIR, and ICS/SCADA security.",
-    "joinUrl": "https://discord.gg/sans",
-    "tags": [
-      "sans",
-      "giac",
-      "dfir",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/OSINT Intelligence Guild",
