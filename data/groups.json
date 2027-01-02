@@ -1,5 +1,22 @@
 [
   {
+    "title": "Bug Bounty Community Discord",
+    "platform": "Discord",
+    "category": "Bug Bounty",
+    "memberCount": "48,000+ members",
+    "description": "Active collaborative group for web vulnerability hunters, sharing tips on GraphQL, OAuth bugs, and Burp Suite extensions.",
+    "joinUrl": "https://discord.gg/bugbounty",
+    "tags": [
+      "bugbounty",
+      "burp-suite",
+      "web-app",
+      "discord"
+    ],
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02",
+    "featured": true
+  },
+  {
     "title": "r/OSINT Intelligence Guild",
     "platform": "Reddit",
     "category": "Infosec",
@@ -12,7 +29,7 @@
       "investigation",
       "reddit"
     ],
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31",
     "featured": true
   },
@@ -1138,21 +1155,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "title": "Bug Bounty Community Discord",
-    "platform": "Discord",
-    "category": "Bug Bounty",
-    "memberCount": "48,000+ members",
-    "description": "Active collaborative group for web vulnerability hunters, sharing tips on GraphQL, OAuth bugs, and Burp Suite extensions.",
-    "joinUrl": "https://discord.gg/bugbounty",
-    "tags": [
-      "bugbounty",
-      "burp-suite",
-      "web-app",
-      "discord"
-    ],
-    "isTodaysPick": false
   },
   {
     "title": "r/computerforensics (DFIR)",
